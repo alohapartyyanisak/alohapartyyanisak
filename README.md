@@ -13,7 +13,7 @@ Data and analytics engineering, AI agents, and small apps for things I care abou
 
 Most plans treat running and the gym as two separate worlds. Tempo Grid puts them on one calendar and plans each day around the time you really have. It reads what your watch recorded and asks how the session felt, then suggests what should change. It acts like a careful coach: safety comes first, and nothing in your plan changes until you approve it.
 
-**Where it is now:** I use it every day for my own marathon training, from strength sessions and hill repeats to swims, and I improve it from that feedback before anyone else tries it.
+**Where it is now:** I use it every day for my own trail marathon training, from strength sessions and hill repeats to swims, and I improve it from that feedback before anyone else tries it.
 
 **Coming soon.** If you train for runs and lift too, or you build things like this, I'd love to hear from you. Ask questions, share ideas, or just compare notes.
 
