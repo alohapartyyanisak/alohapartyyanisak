@@ -30,5 +30,5 @@ Course work and tutorials, kept for reference.
 | [sfguide-data-engineering-with-notebooks](https://github.com/alohapartyyanisak/sfguide-data-engineering-with-notebooks) | Snowflake data engineering with notebooks |
 | [sfquickstarts](https://github.com/alohapartyyanisak/sfquickstarts) | Snowflake quickstarts |
 | [llm-agents-from-scratch](https://github.com/alohapartyyanisak/llm-agents-from-scratch) | LLM agents and multi-agent systems |
-| [tmm](https://github.com/alohapartyyanisak/tmm) | Course fork |
+| [tmm](https://github.com/alohapartyyanisak/tmm) | Databricks training workshops and demos: Lakeflow pipelines, Genie, Lakebase, AI agents |
 | [azure-c360-coexistence-workshop](https://github.com/alohapartyyanisak/azure-c360-coexistence-workshop) | Azure Databricks workshop: Customer 360 churn demo |
