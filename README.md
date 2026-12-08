@@ -31,3 +31,4 @@ Course work and tutorials, kept for reference.
 | [sfquickstarts](https://github.com/alohapartyyanisak/sfquickstarts) | Snowflake quickstarts |
 | [llm-agents-from-scratch](https://github.com/alohapartyyanisak/llm-agents-from-scratch) | LLM agents and multi-agent systems |
 | [tmm](https://github.com/alohapartyyanisak/tmm) | Course fork |
+| [azure-c360-coexistence-workshop](https://github.com/alohapartyyanisak/azure-c360-coexistence-workshop) | Azure Databricks workshop: Customer 360 churn demo |
